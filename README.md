@@ -1,1 +1,1 @@
-### Thingking-Machine (oaio).
+### Knowing-Machine (oaio).

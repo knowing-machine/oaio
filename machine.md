@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Thingking
+title: Knowing
 ---
 <div id="machina-config"
      data-machine-settings="{{ site.machine | jsonify | escape }}"
@@ -24,7 +24,7 @@ title: Thingking
 
 <div id="loading-overlay" class="popup-overlay" style="display: none;">
     <div class="popup">
-        <h5>{{ site.machine.name }} is thingking...</h5>
+        <h5>{{ site.machine.name }} is knowing...</h5>
     </div>
 </div>
 
